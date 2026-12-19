@@ -618,6 +618,138 @@
       .wishes-grid { grid-template-columns: 1fr; }
       .cover-title { font-size: 31px; }
     }
+
+    /* ================= OPTIMASI KHUSUS LAYAR HP ================= */
+    html, body {
+      overflow-x: hidden;
+      min-height: 100dvh;
+      -webkit-text-size-adjust: 100%;
+    }
+
+    @media (max-width: 600px) {
+      body {
+        padding: 18px 12px 90px;
+        align-items: flex-start;
+      }
+
+      /* Layar pembuka di HP */
+      .cover-screen {
+        padding: 12px;
+        border-radius: 16px;
+        margin: auto 0;
+      }
+      .cover-inner {
+        padding: 40px 20px;
+      }
+      .cover-title {
+        font-size: 30px;
+        line-height: 1.22;
+      }
+      .cover-subtitle {
+        font-size: 13.5px;
+        line-height: 1.75;
+        margin-bottom: 28px;
+      }
+      .btn-open {
+        width: 100%;
+        padding: 14px 20px;
+        font-size: 11px;
+        letter-spacing: 1.6px;
+      }
+
+      /* Kertas surat di HP */
+      .letter-wrapper {
+        padding: 10px;
+        border-radius: 16px;
+      }
+      .letter-inner {
+        padding: 28px 18px;
+        border-radius: 12px;
+      }
+      .corner {
+        width: 14px;
+        height: 14px;
+      }
+
+      /* Header surat */
+      .doc-header {
+        margin-bottom: 28px;
+      }
+      .doc-header h1 {
+        font-size: 29px;
+        line-height: 1.2;
+      }
+      .doc-header .meta {
+        font-size: 12.5px;
+        line-height: 1.5;
+      }
+
+      /* Isi teks surat */
+      .letter-body {
+        font-size: 14.5px;
+        line-height: 1.85;
+      }
+      .letter-body .salutation {
+        font-size: 21px;
+        line-height: 1.4;
+        margin-bottom: 18px;
+      }
+      .letter-body p {
+        text-align: left;
+        margin-bottom: 16px;
+      }
+      .quote-highlight {
+        margin: 24px 0;
+        padding: 18px 18px;
+        font-size: 18px;
+        line-height: 1.6;
+      }
+
+      /* Tanda tangan */
+      .signature-block .name {
+        font-size: 26px;
+      }
+
+      /* Tombol doa & pelukan */
+      .wishes-grid {
+        grid-template-columns: 1fr;
+        gap: 10px;
+      }
+      .wish-btn {
+        padding: 13px 12px;
+        font-size: 12.5px;
+      }
+      .wish-panel {
+        padding: 18px 16px;
+        font-size: 17.5px;
+      }
+      .btn-hug {
+        width: 100%;
+        padding: 14px 20px;
+        font-size: 11px;
+        letter-spacing: 1.4px;
+      }
+
+      /* Tombol musik melayang lebih ramping di HP */
+      .music-btn {
+        bottom: 14px;
+        right: 14px;
+        padding: 9px 14px;
+        font-size: 11px;
+        gap: 7px;
+      }
+
+      /* Perkecil aurora agar HP tidak berat/lag */
+      .orb, .aurora {
+        filter: blur(75px);
+      }
+    }
+
+    @media (max-width: 380px) {
+      .cover-title { font-size: 26px; }
+      .doc-header h1 { font-size: 25px; }
+      .letter-body { font-size: 14px; }
+    }
   </style>
 </head>
 <body>
